@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.input:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+  border-color: #3b82f6;
+}
+.card {
+  background-color: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px 0 rgba(99, 102, 241, 0.08); 
+}
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+  color: #2563eb; 
+  font-weight: 600; 
+}
+.tab-underline {
+  border-bottom: 1px solid #e5e7eb; 
+}
+.tab-underline::after{
+  content:"";
+  display:block;
+  height:3px;
+  width:180px;
+  background:#3b82f6;
+  margin-top:-1px;
+}
